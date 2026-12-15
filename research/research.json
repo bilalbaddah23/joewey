@@ -1,0 +1,210 @@
+{
+  "brand": "Joewey",
+  "handle": "Joeweyzalkabranch",
+  "instagram": "https://www.facebook.com/Joeweyzalkabranch/",
+  "facebook": "https://www.facebook.com/Joeweyzalkabranch/",
+  "contactMode": "facebook",
+  "phone": "",
+  "displayPhone": "",
+  "followersDisplay": "2.7K",
+  "followersObserved": 2700,
+  "latestVisiblePost": "2026-11-27",
+  "researchDate": "2026-11-29",
+  "profileObservedDate": "2026-11-29",
+  "profileBio": "Root browser observed primary Facebook page on Nov29:2.7K followers; Zalka Sayde Street Chaaya building ground floor; telephone01 899820; latest visible postNov27. No independent website shown in Intro.",
+  "bioLinks": [],
+  "branches": [
+    {
+      "name": "Zalka, Sayde Street, Chaaya Building, ground floor, Lebanon",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Zalka,+Sayde+Street,+Chaaya+Building,+ground+floor,+Lebanon"
+    }
+  ],
+  "about": "Joewey shares women’s and men’s fashion from its Zalka shop. Explore the photographed collection references, keep your favourites and contact the shop to confirm current choices.",
+  "hours": "Confirm current shop hours with the team",
+  "heroImage": "C:/Projects/prospect-research/nov29-ten/joewey/assets/1701115435057498.jpg",
+  "storyImage": "C:/Projects/prospect-research/nov29-ten/joewey/assets/2809557052779420.jpg",
+  "galleryImages": [
+    "C:/Projects/prospect-research/nov29-ten/joewey/assets/2809557052779420.jpg",
+    "C:/Projects/prospect-research/nov29-ten/joewey/assets/1701115435057498.jpg",
+    "C:/Projects/prospect-research/nov29-ten/joewey/assets/1436268368569666.jpg",
+    "C:/Projects/prospect-research/nov29-ten/joewey/assets/1142754765217155.jpg",
+    "C:/Projects/prospect-research/nov29-ten/joewey/assets/2506659463077020.jpg",
+    "C:/Projects/prospect-research/nov29-ten/joewey/assets/1866595338029959.jpg"
+  ],
+  "products": [
+    {
+      "id": "cream-padded-jacket",
+      "name": "Cream Padded Jacket",
+      "category": "Jackets",
+      "description": "A short cream padded-looking jacket with a broad textured collar and sleeves, shown in a mirror collection image. Current availability and final terms are confirmed directly by the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov29-ten/joewey/assets/2809557052779420.jpg"
+      ],
+      "sourcePost": "https://www.facebook.com/reel/2809557052779420/",
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "floral-knit-cardigan",
+      "name": "Floral Knit Cardigan",
+      "category": "Knitwear",
+      "description": "A light button-front cardigan with large pale floral shapes and contrasting dark flower centres. Current availability and final terms are confirmed directly by the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov29-ten/joewey/assets/1701115435057498.jpg"
+      ],
+      "sourcePost": "https://www.facebook.com/reel/1701115435057498/",
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "brown-belted-knit-top",
+      "name": "Brown Belted Knit Top",
+      "category": "Tops",
+      "description": "A brown high-neck long-sleeved top styled with a broad dark belt and a short pleated skirt. Confirm whether the belt is included; other garments are separate. Current availability and final terms are confirmed directly by the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov29-ten/joewey/assets/1436268368569666.jpg"
+      ],
+      "sourcePost": "https://www.facebook.com/reel/1436268368569666/",
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "brown-jeans-reference",
+      "name": "Brown Jeans Reference",
+      "category": "Denim",
+      "description": "The shop’s jeans restock post shows brown jeans with a white top. The published single-item price is $25; confirm the exact pictured reference, size and current offer with the shop. Current availability and final terms are confirmed directly by the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov29-ten/joewey/assets/1142754765217155.jpg"
+      ],
+      "sourcePost": "https://www.facebook.com/reel/1142754765217155/",
+      "price": 25,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "priceEvidence": {
+        "amount": 25,
+        "currency": "USD",
+        "sourcePost": "https://www.facebook.com/reel/1142754765217155/",
+        "caption": "RESTOCKKK‼️‼️\n\nGet Your Jeans Now For 25$ ONLY✨\n\n#joeweyzalka",
+        "observedDate": "2026-11-29",
+        "publishedDate": "2026-11-11",
+        "type": "Published single-item dollar price in exact primary Facebook Reel metadata; same post’s cover is used for product image",
+        "currencyContext": "Lebanese shop published dollar amount; retained as USD without conversion"
+      }
+    },
+    {
+      "id": "olive-textured-collar-jacket",
+      "name": "Olive Textured-Collar Jacket",
+      "category": "Jackets",
+      "description": "An olive jacket shown on a hanger with a broad dark textured collar. Materials and exact fit are confirmed by the shop. Current availability and final terms are confirmed directly by the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov29-ten/joewey/assets/2506659463077020.jpg"
+      ],
+      "sourcePost": "https://www.facebook.com/reel/2506659463077020/",
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "dark-zip-jacket",
+      "name": "Dark Zip Jacket",
+      "category": "Jackets",
+      "description": "A dark zip-front jacket with a collar, presented on a hanger over a ribbed high-neck top. This reference is for the jacket, not the full styled outfit. Current availability and final terms are confirmed directly by the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov29-ten/joewey/assets/1866595338029959.jpg"
+      ],
+      "sourcePost": "https://www.facebook.com/reel/1866595338029959/",
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    }
+  ],
+  "websiteCheck": {
+    "result": "No matching independent official website or ordering catalogue found in reviewed sources",
+    "primary": "Exact public primary Facebook Reel pages checked; metadata identifies the same business, and image and caption are from that post. Public business-page link-menu inspection is limited; the secondary archive’s website field and bounded name/handle/contact searches were reviewed. Parent current primary-page check Nov29 confirmed same address and no independent website in Intro.",
+    "boundedSearches": [
+      "\"Joewey\" website shop Instagram",
+      "\"Joewey\" \"Instagram\" Zalka",
+      "\"Joeweyzalkabranch\" Whatsapp"
+    ],
+    "sources": [
+      "https://www.facebook.com/Joeweyzalkabranch/",
+      "https://www.globuya.com/LB/Az-Zalqa%27/1534139973554645/Joewey"
+    ],
+    "caveat": "This is a bounded no-matching-website finding, not proof that an unlisted website does not exist. No unverified Instagram handle is invented."
+  },
+  "contactEvidence": "Primary business posts identify Joewey and#joeweyzalka; public archive names officialFacebook pageJoeweyzalkabranch. Instagram username and WhatsApp number remain unverified, so enquiries should open the officialFacebook page and allow the visitor to message manually.",
+  "priceEvidence": "Exact primary post captions and matching primary cover images support published single-item USD amounts. Individual product priceEvidence preserves captions, sourcePost, observation date and any documented bundle offers. Other prices remain null.",
+  "imageCaution": "All catalogue images are public business-published primaryFacebook Reel covers obtained from their ownpost og:image metadata, not video frames. Full primaryHTML and metadata/source records are retained. Informational sizing video and unrelated collage/promotional covers excluded. Descriptive names do not claim live stock, materials or authenticity.",
+  "imageSources": [
+    {
+      "file": "C:/Projects/prospect-research/nov29-ten/joewey/assets/2809557052779420.jpg",
+      "post": "https://www.facebook.com/reel/2809557052779420/",
+      "alt": "A short cream padded-looking jacket with a broad textured collar and sleeves, shown in a mirror collection image.",
+      "sha256": "e945f01eaec3afadbc41ef89296a836eed86aea292bd7efc286b522880dbd097",
+      "primaryCaption": "Order Yours Now!✨\n\n#joeweyzalka",
+      "observedDate": "2026-11-29",
+      "publishedDateFromPostArchive": "13/11/2026",
+      "sourceKind": "Business-published primary Facebook Reel cover from public og:image metadata; not an extracted video frame"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov29-ten/joewey/assets/1701115435057498.jpg",
+      "post": "https://www.facebook.com/reel/1701115435057498/",
+      "alt": "A light button-front cardigan with large pale floral shapes and contrasting dark flower centres.",
+      "sha256": "c55242d065f8167d7df2c70f56d641e81f0516b2891ca13dcae25b3baabe15d2",
+      "primaryCaption": "Cozy florals, effortless denim & a touch of everyday chic. 🤍🌸 The perfect casual look for the season! ✨\n\n#joeweyzalka",
+      "observedDate": "2026-11-29",
+      "publishedDateFromPostArchive": "13/11/2026",
+      "sourceKind": "Business-published primary Facebook Reel cover from public og:image metadata; not an extracted video frame"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov29-ten/joewey/assets/1436268368569666.jpg",
+      "post": "https://www.facebook.com/reel/1436268368569666/",
+      "alt": "A brown high-neck long-sleeved top styled with a broad dark belt and a short pleated skirt. Confirm whether the belt is included; other garments are separate.",
+      "sha256": "98840851123bcba90d0909c0fb85c0525b2fe8b041eac378e0d3cbf2da44839f",
+      "primaryCaption": "Chocolate brown, black boots & a little attitude. 🤎🖤 Effortlessly chic.\n\n#Joeweyzalka",
+      "observedDate": "2026-11-29",
+      "publishedDateFromPostArchive": "12/11/2026",
+      "sourceKind": "Business-published primary Facebook Reel cover from public og:image metadata; not an extracted video frame"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov29-ten/joewey/assets/1142754765217155.jpg",
+      "post": "https://www.facebook.com/reel/1142754765217155/",
+      "alt": "The shop’s jeans restock post shows brown jeans with a white top. The published single-item price is $25; confirm the exact pictured reference, size and current offer with the shop.",
+      "sha256": "6bd113d3c6b75c5ab1ac3dd2fe1e1d696d92f7df95f6204b153c4d18ee6f6156",
+      "primaryCaption": "RESTOCKKK‼️‼️\n\nGet Your Jeans Now For 25$ ONLY✨\n\n#joeweyzalka",
+      "observedDate": "2026-11-29",
+      "publishedDateFromPostArchive": "11/11/2026",
+      "sourceKind": "Business-published primary Facebook Reel cover from public og:image metadata; not an extracted video frame"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov29-ten/joewey/assets/2506659463077020.jpg",
+      "post": "https://www.facebook.com/reel/2506659463077020/",
+      "alt": "An olive jacket shown on a hanger with a broad dark textured collar. Materials and exact fit are confirmed by the shop.",
+      "sha256": "af50dc133a51b753cbe02ed6deb33a2bb0c0c1090f0ed65edd71cafe2fd9b14a",
+      "primaryCaption": "",
+      "observedDate": "2026-11-29",
+      "publishedDateFromPostArchive": "04/11/2026",
+      "sourceKind": "Business-published primary Facebook Reel cover from public og:image metadata; not an extracted video frame"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov29-ten/joewey/assets/1866595338029959.jpg",
+      "post": "https://www.facebook.com/reel/1866595338029959/",
+      "alt": "A dark zip-front jacket with a collar, presented on a hanger over a ribbed high-neck top. This reference is for the jacket, not the full styled outfit.",
+      "sha256": "bdbb3ec193bfa61006cadbf711c8927d5529380873dab873cbdb29542eb26115",
+      "primaryCaption": "#joeweyzalka #explorepage #fashionaddict",
+      "observedDate": "2026-11-29",
+      "publishedDateFromPostArchive": "03/11/2026",
+      "sourceKind": "Business-published primary Facebook Reel cover from public og:image metadata; not an extracted video frame"
+    }
+  ],
+  "socialPlatform": "facebook"
+}

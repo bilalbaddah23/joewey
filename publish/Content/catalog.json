@@ -1,0 +1,129 @@
+{
+  "brand": "Joewey",
+  "contactMode": "facebook",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "https://www.facebook.com/Joeweyzalkabranch/",
+  "hours": "Confirm current shop hours with the team",
+  "hero": "/images/photo-da3a6e11197ba593.jpg",
+  "story": "/images/photo-91c55a40549aefa5.jpg",
+  "galleryImages": [
+    "/images/photo-91c55a40549aefa5.jpg",
+    "/images/photo-da3a6e11197ba593.jpg",
+    "/images/photo-bba812614f9b648f.jpg",
+    "/images/photo-0ce563432a8ab79a.jpg",
+    "/images/photo-d6fe6e3a907b0a9e.jpg",
+    "/images/photo-27797b928a5e02a3.jpg"
+  ],
+  "products": [
+    {
+      "id": "cream-padded-jacket",
+      "name": "Cream Padded Jacket",
+      "collection": "Jackets",
+      "audience": "The edit",
+      "family": "",
+      "description": "A short cream padded-looking jacket with a broad textured collar and sleeves, shown in a mirror collection image. Current availability and final terms are confirmed directly by the shop.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-91c55a40549aefa5.jpg"
+      ],
+      "source": "https://www.facebook.com/reel/2809557052779420/"
+    },
+    {
+      "id": "floral-knit-cardigan",
+      "name": "Floral Knit Cardigan",
+      "collection": "Knitwear",
+      "audience": "The edit",
+      "family": "",
+      "description": "A light button-front cardigan with large pale floral shapes and contrasting dark flower centres. Current availability and final terms are confirmed directly by the shop.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-da3a6e11197ba593.jpg"
+      ],
+      "source": "https://www.facebook.com/reel/1701115435057498/"
+    },
+    {
+      "id": "brown-belted-knit-top",
+      "name": "Brown Belted Knit Top",
+      "collection": "Tops",
+      "audience": "The edit",
+      "family": "",
+      "description": "A brown high-neck long-sleeved top styled with a broad dark belt and a short pleated skirt. Confirm whether the belt is included; other garments are separate. Current availability and final terms are confirmed directly by the shop.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-bba812614f9b648f.jpg"
+      ],
+      "source": "https://www.facebook.com/reel/1436268368569666/"
+    },
+    {
+      "id": "brown-jeans-reference",
+      "name": "Brown Jeans Reference",
+      "collection": "Denim",
+      "audience": "The edit",
+      "family": "",
+      "description": "The shop’s jeans restock post shows brown jeans with a white top. The published single-item price is $25; confirm the exact pictured reference, size and current offer with the shop. Current availability and final terms are confirmed directly by the shop.",
+      "notes": [],
+      "price": 25,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-0ce563432a8ab79a.jpg"
+      ],
+      "source": "https://www.facebook.com/reel/1142754765217155/"
+    },
+    {
+      "id": "olive-textured-collar-jacket",
+      "name": "Olive Textured-Collar Jacket",
+      "collection": "Jackets",
+      "audience": "The edit",
+      "family": "",
+      "description": "An olive jacket shown on a hanger with a broad dark textured collar. Materials and exact fit are confirmed by the shop. Current availability and final terms are confirmed directly by the shop.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-d6fe6e3a907b0a9e.jpg"
+      ],
+      "source": "https://www.facebook.com/reel/2506659463077020/"
+    },
+    {
+      "id": "dark-zip-jacket",
+      "name": "Dark Zip Jacket",
+      "collection": "Jackets",
+      "audience": "The edit",
+      "family": "",
+      "description": "A dark zip-front jacket with a collar, presented on a hanger over a ribbed high-neck top. This reference is for the jacket, not the full styled outfit. Current availability and final terms are confirmed directly by the shop.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-27797b928a5e02a3.jpg"
+      ],
+      "source": "https://www.facebook.com/reel/1866595338029959/"
+    }
+  ],
+  "services": [],
+  "branches": [
+    {
+      "name": "Zalka, Sayde Street, Chaaya Building, ground floor, Lebanon",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Zalka,+Sayde+Street,+Chaaya+Building,+ground+floor,+Lebanon"
+    }
+  ]
+}
